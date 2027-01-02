@@ -1,8 +1,8 @@
 {
-  "recorded_utc": "2027-01-01T08:10:29+00:00",
+  "recorded_utc": "2027-01-02T07:41:29+00:00",
   "source": "https://priyanshupant.goatcounter.com/counter/TOTAL.json",
-  "goatcounter_count": 340,
+  "goatcounter_count": 346,
   "flagcounter_historical": 240,
-  "approximate_combined_count": 580,
+  "approximate_combined_count": 586,
   "note": "Approximate sum of two services measuring traffic differently; not a deduplicated unique-visitor total."
 }
